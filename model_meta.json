@@ -1,0 +1,24 @@
+{
+  "best_model": "LogisticRegression",
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "n_samples": 5000,
+  "n_features": 14,
+  "feature_names": [
+    "complexity_score",
+    "grammar_errors_count",
+    "sentence_length",
+    "char_count",
+    "word_count",
+    "avg_word_length",
+    "lexical_diversity",
+    "uppercase_ratio",
+    "punctuation_density",
+    "starts_with_lowercase",
+    "has_emoji",
+    "informal_word_count",
+    "ai_phrase_count",
+    "typo_count"
+  ]
+}
